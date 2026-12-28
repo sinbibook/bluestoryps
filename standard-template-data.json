@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.4.0",
-    "generatedAt": "2026-12-28T01:10:59.241504932Z",
+    "version": "1.5.0",
+    "generatedAt": "2026-12-28T01:24:49.304496544Z",
     "templateType": "trip_h",
     "propertyId": "4e6658ac-8276-4e5a-9b33-9e1d38a87c3b",
     "homepageId": "01a1734e-c084-71fb-a6ee-21d4637087cc"
@@ -1852,73 +1852,89 @@
                 "title": "BLUESTORY",
                 "images": [
                   {
-                    "id": "01a2a60b-00a9-79c9-9073-7d0583944827",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/index_hero/1798082068092-dmagkebcch.jpg",
+                    "id": "01a2ba40-002b-7850-a682-26efc7a54c3b",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/index_hero/1798421085827-qth3n0o1kg.jpg",
                     "sortOrder": 0,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a2a60b-0172-74fd-aed1-cf14af7afc98",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/index_hero/1798082068087-ikhtdvmjsu.jpg",
+                    "id": "01a2ba40-0085-77f9-bb3f-cad405dbe339",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/index_hero/1798421085830-iy9s7svm5d.jpg",
                     "sortOrder": 1,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a2ba33-578e-7cf8-8780-0e5ab9bc0b47",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/index_hero/1798420256154-my58ead71d.jpg",
+                    "id": "01a2ba40-0015-797d-8b03-4c7628b139d5",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/index_hero/1798421085840-13zzx8clcj.jpg",
                     "sortOrder": 2,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a2a60b-00be-7c4f-a6ad-43562b15fb3a",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/index_hero/1798082068083-qrvz7i84t1.jpg",
+                    "id": "01a2ba40-0036-7e60-a897-d7a120803438",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/index_hero/1798421085841-wzw9h1jko2.jpg",
                     "sortOrder": 3,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a2a60b-0001-7164-8409-6c2469fe3242",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/index_hero/1798082068076-yn80k1x6av.jpg",
+                    "id": "01a2ba40-00c9-7c12-a021-e5179447d2d7",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/index_hero/1798421085830-ludf0zwjxv.jpg",
                     "sortOrder": 4,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a2a60b-010e-72f0-bc9a-92fcd1926b35",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/index_hero/1798082068085-9sbep6af6y.jpg",
+                    "id": "01a2ba40-004c-7339-b0b0-354c71976430",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/index_hero/1798421085834-dhtj93uime.jpg",
                     "sortOrder": 5,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a2a60b-007e-7c34-908b-8f84ad965550",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/index_hero/1798082068092-yq4thvk4v0.jpg",
+                    "id": "01a2ba40-0023-7f94-be36-fd2e1a12377f",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/index_hero/1798421085828-744vkc73ed.jpg",
                     "sortOrder": 6,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a2ba33-576e-76d2-b79f-8cecdf66266f",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/index_hero/1798420256148-bhzkplqiv5.jpg",
+                    "id": "01a2ba40-00e1-70a2-866b-fbc351cfd2e7",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/index_hero/1798421085843-nr74s45ugz.jpg",
                     "sortOrder": 7,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a2a60b-0174-78f6-9de6-009af2f1f733",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/index_hero/1798082068095-czibn0ankc.jpg",
+                    "id": "01a2ba40-00d5-76d4-90b1-aad270fb31bf",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/index_hero/1798421085831-5evscynbhs.jpg",
                     "sortOrder": 8,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a2ba40-009f-7b2a-8ff7-74593b668a6c",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/index_hero/1798421085829-rm5vt6gt9p.jpg",
+                    "sortOrder": 9,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a2ba40-007c-7769-a64c-f542815e4aa8",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/index_hero/1798421085855-hd3m817rds.jpg",
+                    "sortOrder": 10,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
@@ -1932,8 +1948,8 @@
                 "title": "Healing & Rest",
                 "images": [
                   {
-                    "id": "01a2a60b-011d-74ce-a61f-7474a7e6d435",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/index_closing/1798082068086-zmsmg1f33o.jpg",
+                    "id": "01a2ba40-012d-7765-b21c-e90a74b341b4",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/index_closing/1798421085849-c7sgm8qy4s.jpg",
                     "sortOrder": 0,
                     "description": "",
                     "isSelected": true,
@@ -1956,8 +1972,8 @@
                     "blockId": null
                   },
                   {
-                    "id": "01a2a60b-012e-77e2-b4ac-7345a1308041",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/index_essence/1798082068079-uviu90vdhm.jpg",
+                    "id": "01a2ba40-0110-7d8a-9d60-aa034de00b33",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/index_essence/1798421085845-r62kxxz9od.jpg",
                     "sortOrder": 1,
                     "description": "",
                     "isSelected": true,
@@ -2087,9 +2103,9 @@
                   "title": "Clean & Cozy, Bluestory",
                   "images": [
                     {
-                      "id": "01a2a60b-02d0-7b0d-8bb2-66b7e094d8f5",
-                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/main_about/1798082068086-iv0iyt9upg.jpg",
-                      "sortOrder": 0,
+                      "id": "01a2ba40-01d1-7a8a-bb06-2f34a34ccd0a",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/main_about/1798421085856-8pnebyyifk.jpg",
+                      "sortOrder": 2,
                       "description": "",
                       "isSelected": true,
                       "blockId": "f360efae-2626-4a94-b219-daaa51ba2c5d"
@@ -2097,7 +2113,7 @@
                     {
                       "id": "01a2a60b-0221-77e6-beee-0fa36f1bafc1",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/main_about/1798082068091-qh7fds484s.jpg",
-                      "sortOrder": 1,
+                      "sortOrder": 3,
                       "description": "",
                       "isSelected": true,
                       "blockId": "f360efae-2626-4a94-b219-daaa51ba2c5d"
@@ -2112,7 +2128,7 @@
                     {
                       "id": "01a2a60b-0270-7299-ac6d-341ccafd7c78",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/main_about/1798082068095-v0rj3qdy2d.jpg",
-                      "sortOrder": 2,
+                      "sortOrder": 0,
                       "description": "",
                       "isSelected": true,
                       "blockId": "b362564f-89b1-43aa-bcee-8a2269aa9cd0"
@@ -2120,7 +2136,7 @@
                     {
                       "id": "01a2a60b-01c8-7071-9927-8a5b60c1b926",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/main_about/1798082068079-6uu6pvuoyx.jpg",
-                      "sortOrder": 3,
+                      "sortOrder": 1,
                       "description": "",
                       "isSelected": true,
                       "blockId": "b362564f-89b1-43aa-bcee-8a2269aa9cd0"
@@ -2133,8 +2149,8 @@
                   "title": "Clean & Cozy, Bluestory",
                   "images": [
                     {
-                      "id": "01a2a60b-021a-7162-a5c3-716790188b9d",
-                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/main_about/1798082068082-yg9gz2xwzx.jpg",
+                      "id": "01a2ba40-0088-71ec-b855-a028fe4dc611",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/main_about/1798421085844-ff3byz3db7.jpg",
                       "sortOrder": 4,
                       "description": "",
                       "isSelected": true,
@@ -2149,8 +2165,8 @@
                       "blockId": "4948b98f-31bb-407c-a856-38b61771fcee"
                     },
                     {
-                      "id": "01a2a60b-01b9-7a67-a4b0-24654b13bc27",
-                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/main_about/1798082068099-41ho7t3xa4.jpg",
+                      "id": "01a2ba40-01d6-747f-9657-27c927d8d733",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1734e-c084-71fb-a6ee-21d4637087cc/main_about/1798421085863-vflub7ck6g.jpg",
                       "sortOrder": 6,
                       "description": "",
                       "isSelected": true,
